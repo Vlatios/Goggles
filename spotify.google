@@ -1,0 +1,18 @@
+! name: No Spotify
+! description: Remove results from spotify
+! public: true
+! author: https://gitlab.com/Vlatios
+! homepage: https://gitlab.com/Vlatios/Goggles
+
+$discard,site=spotify.com
+$discard,site=open.spotify.com
+$discard,site=play.spotify.com
+$discard,site=spclient.wg.spotify.com
+$discard,site=api.spotify.com
+$discard,site=login.spotify.com
+$discard,site=accounts.spotify.com
+$discard,site=www.spotify.com
+$discard,site=*.spotifycdn.net
+$discard,site=*.spotifycdn.com
+$discard,site=*.spotifycdn.org
+$discard,site=*.spotifycdn.co
