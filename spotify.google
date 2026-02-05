@@ -12,7 +12,3 @@ $discard,site=api.spotify.com
 $discard,site=login.spotify.com
 $discard,site=accounts.spotify.com
 $discard,site=www.spotify.com
-$discard,site=*.spotifycdn.net
-$discard,site=*.spotifycdn.com
-$discard,site=*.spotifycdn.org
-$discard,site=*.spotifycdn.co
